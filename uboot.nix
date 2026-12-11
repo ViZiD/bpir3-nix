@@ -34,7 +34,10 @@ let
 
   ubootVersion = "2025.04";
   ubootSrc = pkgs.fetchurl {
-    url = "https://ftp.denx.de/pub/u-boot/u-boot-${ubootVersion}.tar.bz2";
+    urls = [
+      "https://sources.buildroot.net/uboot/u-boot-${ubootVersion}.tar.bz2"
+      "https://ftp.denx.de/pub/u-boot/u-boot-${ubootVersion}.tar.bz2"
+    ];
     hash = "sha256-Q5077ylu/9VBML5qcxxbEYvn/d1/zGY8y8X7GClNhxg=";
   };
 
